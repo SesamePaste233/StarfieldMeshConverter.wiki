@@ -1,12 +1,12 @@
 # Table of Contents
 
-## **Chapter 0**: [Setting Up Your Plugin](1-Hello-World.md#Setting%20Up%20Your%20Plugin)
-A) [Installation](1-Hello-World.md#Installation)
+## **Chapter 0**: [Setting Up Your Plugin](https://github.com/SesamePaste233/StarfieldMeshConverter/wiki/Hello-World#setting-up-your-plugin)
+A) [Installation](https://github.com/SesamePaste233/StarfieldMeshConverter/wiki/Hello-World#installation)
 
-B) [Set Up Paths](1-Hello-World.md#Set%20Up%20Paths)
+B) [Set Up Paths](https://github.com/SesamePaste233/StarfieldMeshConverter/wiki/Hello-World#set-up-paths)
 
-## **Chapter 1**: [Hello World!](1-Hello-World.md#Hello%20World)
-A) [Your First Mesh Export](1-Hello-World.md#Your%20First%20Mesh%20Export)
+## **Chapter 1**: [Hello World!](https://github.com/SesamePaste233/StarfieldMeshConverter/wiki/Hello-World#hello-world)
+A) [Your First Mesh Export](https://github.com/SesamePaste233/StarfieldMeshConverter/wiki/Hello-World#your-first-mesh-export)
 
 ## **Chapter 2**: Model Creation
    Under Construction...
